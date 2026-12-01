@@ -15,7 +15,7 @@ Domänen hålls generell: en utförare kan vara en frisör, en fysioterapeut ell
 
 ## Vyer
 
-Namn i kod, routes och API är på engelska. Det bindande domänkontraktet finns i arkitekturryggraden ([AD-13](../_bmad-output/initiative-sola/architecture-sola/architecture-sola.md#domänkontrakt)); den gäller om något här skiljer sig.
+Namn i kod, routes och API är på engelska. Det bindande domänkontraktet finns i arkitekturryggraden ([AD-13](arkitektur.md#domänkontrakt)); den gäller om något här skiljer sig.
 
 | Route | Roll | Innehåll |
 |---|---|---|
@@ -82,7 +82,6 @@ Appen ger konkreta exempel på [user stories](user-stories.md) 6–10 (statiska 
 
 Varje steg byggs i ren HTML/JS/CSS. När samma lösning skrivs för andra gången flyttas den in i Sola.
 1. **Grund:** `example/web/` med `index.html`, `app.js` och `style.css`, `sola dev` för filservering och live reload, och `example/server/` med API och data i minnet.
-1. **Grund:** `index.html`, `app.js`, `style.css` och en devserver med API och data i minnet.
 2. **Utförare och tider:** startsidan och `/providers/:id` – första listorna och första routingen.
 3. **Inloggning:** `/login`, sessionscookie och guards.
 4. **Brukarens flöde:** boka, mina bokningar, avboka – formulär och asynkront state.
