@@ -15,7 +15,7 @@ Domänen hålls generell: en utförare kan vara en frisör, en fysioterapeut ell
 
 ## Vyer
 
-Namn i kod, routes och API är på engelska. Det bindande domänkontraktet finns i arkitekturryggraden ([AD-13](../_bmad-output/initiative-sola/architecture-sola/architecture-sola.md#domänkontrakt)); den gäller om något här skiljer sig.
+Namn i kod, routes och API är på engelska. Det bindande domänkontraktet finns i arkitekturryggraden ([AD-13](arkitektur.md#domänkontrakt)); den gäller om något här skiljer sig.
 
 | Route | Roll | Innehåll |
 |---|---|---|

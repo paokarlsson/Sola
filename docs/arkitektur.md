@@ -1,17 +1,3 @@
----
-name: 'Sola'
-type: architecture-spine
-purpose: build-substrate
-altitude: initiative
-paradigm: 'Extraherat ramverk: app och ramverk som separata enheter med enkelriktat beroende via import map'
-scope: 'Ramverket Sola, dess Node-verktyg och exempelappen (bokningssystem) som ramverket bryts ut ur'
-status: final
-created: '2026-10-25'
-updated: '2026-10-25'
-binds: [sola, tools, example]
-sources: [docs/design.md, docs/user-stories.md, docs/exempelapp.md]
----
-
 # Architecture Spine — Sola
 
 ## Design Paradigm
@@ -260,7 +246,7 @@ Start i utveckling: `node example/server` och `node tools/sola.mjs dev example/w
 
 ## Capability → Architecture Map
 
-| User story ([docs/user-stories.md](../../../docs/user-stories.md)) | Lives in | Governed by |
+| User story ([docs/user-stories.md](user-stories.md)) | Lives in | Governed by |
 | --- | --- | --- |
 | 1–3 Låg förvaltning, uppgradering via import map, läsbart | `sola/sola.js`, `example/web/index.html` | AD-2, AD-3 |
 | 4 Inga tredjepartsberoenden | hela repot | AD-2 |
